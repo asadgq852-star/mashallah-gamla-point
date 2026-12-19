@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mashallah Gamla Point - Cement Pots & Lush Greenery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --forest: #14451f;
+            --leaf: #236b2c;
+            --sprout: #4caf50;
+            --mint-bg: #eef5ef;
+            --card-bg: #ffffff;
+            --text-dark: #1d261f;
+            --text-muted: #526155;
+            --whatsapp: #25d366;
+            --facebook: #1877f2;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--mint-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background: var(--forest);
+            color: #fff;
+            padding: 8px 5%;
+            font-size: 0.85rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .top-bar a {
+            color: #e2f5e5;
+            text-decoration: none;
+            margin-left: 14px;
+            transition: 0.2s;
+        }
+
+        .top-bar a:hover {
+            color: #fff;
+        }
+
+        /* Sticky Header */
+        header {
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(8px);
+            box-shadow: 0 4px 18px rgba(20, 69, 31, 0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 14px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--forest);
+        }
+
+        .logo i {
+            font-size: 2.1rem;
+            color: var(--sprout);
+        }
+
+        .logo h1 {
+            font-size: 1.35rem;
+            font-weight: 800;
+            line-height: 1.1;
+        }
+
+        .logo span {
+            font-size: 0.78rem;
+            display: block;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            align-items: center;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.94rem;
+            transition: 0.2s;
+        }
+
+        nav ul li a:hover {
+            color: var(--leaf);
+        }
+
+        .nav-wa-btn {
+            background: var(--whatsapp);
+            color: #fff !important;
+            padding: 9px 18px;
+            border-radius: 30px;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .nav-wa-btn:hover {
+            background: #1ebe57;
+            transform: translateY(-1px);
+        }
+
+        /* Hero Section - Pots & Greenery Focus */
+        .hero {
+            position: relative;
+            min-height: 540px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+            padding: 60px 5%;
+            background: linear-gradient(rgba(14, 52, 22, 0.62), rgba(14, 52, 22, 0.72)),
+                        url('7.jpg') center/cover no-repeat,
+                        linear-gradient(135deg, #1b5e20, #388e3c);
+        }
+
+        .hero-inner {
+            max-width: 820px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(76, 175, 80, 0.25);
+            border: 1px solid rgba(255,255,255,0.4);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 16px;
+            letter-spacing: 0.5px;
+        }
+
+        .hero h2 {
+            font-size: 2.9rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 15px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.35);
+        }
+
+        .hero p {
+            font-size: 1.12rem;
+            margin-bottom: 28px;
+            color: #eaf7ec;
+        }
+
+        .hero-btns {
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 13px 26px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.98rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.25s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-green {
+            background: var(--sprout);
+            color: #fff;
+        }
+
+        .btn-green:hover {
+            background: #3d9140;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: rgba(255,255,255,0.12);
+            color: #fff;
+            border: 2px solid #fff;
+        }
+
+        .btn-outline:hover {
+            background: #fff;
+            color: var(--forest);
+        }
+
+        /* Section Common */
+        section {
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 65px 5%;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-header h3 {
+            font-size: 2.1rem;
+            color: var(--forest);
+            font-weight: 700;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-top: 6px;
+        }
+
+        /* Filter Tabs */
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 32px;
+        }
+
+        .tab-btn {
+            padding: 10px 22px;
+            border-radius: 25px;
+            border: 2px solid var(--leaf);
+            background: transparent;
+            color: var(--leaf);
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.25s;
+        }
+
+        .tab-btn.active,
+        .tab-btn:hover {
+            background: var(--leaf);
+            color: #fff;
+        }
+
+        /* Product Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 26px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 22px rgba(20, 69, 31, 0.07);
+            border: 1px solid #d9e8dc;
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 30px rgba(20, 69, 31, 0.14);
+        }
+
+        .card-img-wrap {
+            height: 270px;
+            background: #dfeade;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .card-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .card:hover .card-img-wrap img {
+            transform: scale(1.06);
+        }
+
+        .badge-cat {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(20, 69, 31, 0.85);
+            color: #fff;
+            font-size: 0.75rem;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+
+        .card-body {
+            padding: 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-body h4 {
+            color: var(--forest);
+            font-size: 1.18rem;
+            margin-bottom: 6px;
+        }
+
+        .card-body p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+            flex: 1;
+        }
+
+        .card-order {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: #e9f9ef;
+            color: #15803d;
+            border: 1px solid #b6ecc7;
+            padding: 10px 14px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: 0.2s;
+        }
+
+        .card-order:hover {
+            background: var(--whatsapp);
+            color: #fff;
+            border-color: var(--whatsapp);
+        }
+
+        /* Owner Section */
+        .owner-box {
+            background: #fff;
+            border-radius: 20px;
+            padding: 40px;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            box-shadow: 0 10px 28px rgba(20, 69, 31, 0.08);
+            border: 1px solid #d9e8dc;
+        }
+
+        .owner-photo {
+            flex: 1;
+            min-width: 260px;
+            max-width: 340px;
+            height: 360px;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 5px solid var(--mint-bg);
+            background: #dfeade;
+        }
+
+        .owner-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .owner-info {
+            flex: 2;
+            min-width: 280px;
+        }
+
+        .owner-tag {
+            display: inline-block;
+            background: #e3f3e6;
+            color: var(--forest);
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .owner-info h4 {
+            font-size: 1.9rem;
+            color: var(--forest);
+            margin-bottom: 10px;
+        }
+
+        .owner-info p {
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        /* Contact & Locations */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 22px;
+        }
+
+        .contact-card {
+            background: var(--forest);
+            color: #fff;
+            padding: 26px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(20, 69, 31, 0.15);
+        }
+
+        .contact-card i.big-icon {
+            font-size: 2rem;
+            color: #81c784;
+            margin-bottom: 12px;
+        }
+
+        .contact-card h4 {
+            font-size: 1.2rem;
+            margin-bottom: 6px;
+        }
+
+        .contact-card p {
+            font-size: 0.9rem;
+            color: #d6ebd9;
+            margin-bottom: 16px;
+        }
+
+        .contact-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 10px 14px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.92rem;
+            margin-top: 8px;
+            transition: 0.2s;
+        }
+
+        .cl-wa {
+            background: var(--whatsapp);
+            color: #fff;
+        }
+
+        .cl-call {
+            background: rgba(255,255,255,0.14);
+            color: #fff;
+            border: 1px solid rgba(255,255,255,0.25);
+        }
+
+        .cl-fb {
+            background: var(--facebook);
+            color: #fff;
+        }
+
+        .cl-map {
+            background: #f59e0b;
+            color: #111;
+        }
+
+        .contact-link:hover {
+            opacity: 0.92;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            background: #0e2e15;
+            color: #b7d3bc;
+            text-align: center;
+            padding: 24px 5%;
+            font-size: 0.9rem;
+            border-top: 4px solid var(--sprout);
+        }
+
+        @media (max-width: 768px) {
+            .top-bar { justify-content: center; text-align: center; }
+            .nav-container { flex-direction: column; }
+            nav ul { justify-content: center; gap: 14px; }
+            .hero h2 { font-size: 2.1rem; }
+            .owner-box { padding: 24px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div><i class="fa-solid fa-leaf"></i> Mashallah Gamla Point — Handcrafted Cement Pots & Nursery Plants</div>
+        <div>
+            <a href="tel:03014637127"><i class="fa fa-phone"></i> Yawer Mushtaq: 0301-4637127</a>
+            <a href="tel:+923034275234"><i class="fa fa-phone"></i> Wajid Mehmood: 0303-4275234</a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-seedling"></i>
+                <div>
+                    <h1>MASHALLAH GAMLA POINT</h1>
+                    <span>Cement Pots & Lush Greenery</span>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#collection">Pots & Plants</a></li>
+                    <li><a href="#owner">Owner</a></li>
+                    <li><a href="#contact">Contact & Locations</a></li>
+                    <li>
+                        <a href="https://wa.me/923014637127" class="nav-wa-btn" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i> Order Now
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-inner">
+            <span class="hero-badge"><i class="fa-solid fa-plant-wilt"></i> Direct Nursery | Wholesale & Retail</span>
+            <h2>Mazboot Cement Pots & Fresh Greenery</h2>
+            <p>Apne ghar, lawn aur garden ke liye handcrafted cement gamlay aur un mein lage khoobsurat flowering poday — seedha Mashallah Gamla Point se.</p>
+            <div class="hero-btns">
+                <a href="#collection" class="btn btn-green"><i class="fa-solid fa-leaf"></i> Dekhein Pots & Plants</a>
+                <a href="https://wa.me/923014637127" class="btn btn-outline" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp Order</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pots & Greenery Collection -->
+    <section id="collection">
+        <div class="section-header">
+            <h3>Hamari Cement Pots & Greenery Collection</h3>
+            <p>Mazboot design ke gamlay aur taza phoolon wale poday</p>
+        </div>
+
+        <div class="filter-tabs">
+            <button class="tab-btn active" onclick="filterItems('all', this)">All Products</button>
+            <button class="tab-btn" onclick="filterItems('pots', this)">Cement Pots</button>
+            <button class="tab-btn" onclick="filterItems('plants', this)">Flowering Plants</button>
+        </div>
+
+        <div class="grid" id="productGrid">
+            <!-- Cement Pots -->
+            <div class="card" data-category="pots">
+                <div class="card-img-wrap">
+                    <span class="badge-cat">Cement Pot</span>
+                    <img src="yawer gamla1.webp" alt="Hexagonal Cement Pots" onerror="this.src='https://placehold.co/600x400/d9e8dc/14451f?text=Hexagonal+Cement+Pots'">
+                </div>
+                <div class="card-body">
+                    <h4>Hexagonal Decorative Pots</h4>
+                    <p>Floral embossing aur mazboot finishing wale hexagonal cement gamlay — lawn aur gate ke liye best.</p>
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Hexagonal%20Cement%20Pots%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="card" data-category="pots">
+                <div class="card-img-wrap">
+                    <span class="badge-cat">Cement Pot</span>
+                    <img src="4.webp" alt="Round Cement Tubs" onerror="this.src='https://placehold.co/600x400/d9e8dc/14451f?text=Round+Cement+Tubs'">
+                </div>
+                <div class="card-body">
+                    <h4>Round Cement Tubs & Planters</h4>
+                    <p>Bade aur darmiyane size ke gol cement pots, jo darakht aur flowering plants ke liye ideal hain.</p>
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Round%20Cement%20Tubs%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="card" data-category="pots">
+                <div class="card-img-wrap">
+                    <span class="badge-cat">Cement Pot</span>
+                    <img src="3.webp" alt="Rectangular Cement Trough" onerror="this.src='https://placehold.co/600x400/d9e8dc/14451f?text=Rectangular+Cement+Pots'">
+                </div>
+                <div class="card-body">
+                    <h4>Rectangular Cement Troughs</h4>
+                    <p>Boundary walls, terrace aur belon (climbers) ke liye lambi shape ke mazboot cement planters.</p>
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Rectangular%20Cement%20Troughs%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="card" data-category="pots">
+                <div class="card-img-wrap">
+                    <span class="badge-cat">Cement Pot</span>
+                    <img src="2.webp" alt="Oval Cement Planters" onerror="this.src='https://placehold.co/600x400/d9e8dc/14451f?text=Oval+Cement+Planters'">
+                </div>
+                <div class="card-body">
+                    <h4>Oval & Dish Cement Planters</h4>
+                    <p>Wide-mouth oval gamlay, jo multi-plant arrangement aur miniature garden look ke liye khoobsurat lagte hain.</p>
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Oval%20Cement%20Planters%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Flowering Plants & Greenery -->
+            <div class="card" data-category="plants">
+                <div class="card-img-wrap">
+                    <span class="badge-cat">Greenery</span>
+                    <img src="7.jpg" alt="Bougainvillea Topiary Tree" onerror="this.src='https://placehold.co/600x400/cde6d2/14451f?text=Bougainvillea+Topiary'">
+                </div>
+                <div class="card-body">
+                    <h4>Bougainvillea Topiary in Pot</h4>
+                    <p>Lal aur orange phoolon se bhare umbrella-shaped bougainvillea poday, hamare apne cement gamle mein ready.</p>
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Bougainvillea%20Topiary%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="card" data-category="plants">
+                <div class="card-img-wrap">
+                    <span class="badge-cat">Greenery</span>
+                    <img src="6.jpg" alt="Colorful Bougainvillea Collection" onerror="this.src='https://placehold.co/600x400/cde6d2/14451f?text=Colorful+Bougainvillea'">
+                </div>
+                <div class="card-body">
+                    <h4>Tall Multi-Color Bougainvillea</h4>
+                    <p>Oonchay aur bharpoor phoolon wale colorful plants jo aapke garden ko fresh aur vibrant look dete hain.</p>
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Tall%20Bougainvillea%20Pots%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="card" data-category="plants">
+                <div class="card-img-wrap">
+                    <span class="badge-cat">Greenery</span>
+                    <img src="5.jpg" alt="Bonsai Style Bougainvillea" onerror="this.src='https://placehold.co/600x400/cde6d2/14451f?text=Bonsai+Bougainvillea'">
+                </div>
+                <div class="card-body">
+                    <h4>Bonsai-Style Flowering Display</h4>
+                    <p>Khaas shaped stems aur mix red/orange flowers — entrance aur patio ke liye shandar centerpiece.</p>
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Bonsai%20Bougainvillea%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Owner Section -->
+    <section id="owner">
+        <div class="owner-box">
+            <div class="owner-photo">
+                <img src="yswer.jpg" alt="Yawer Mushtaq - Mashallah Gamla Point" onerror="this.src='https://placehold.co/400x450/d9e8dc/14451f?text=Yawer+Mushtaq'">
+            </div>
+            <div class="owner-info">
+                <span class="owner-tag">Owner & Nursery Head</span>
+                <h4>Yawer Mushtaq</h4>
+                <p>Mashallah Gamla Point par hum har size ke mazboot cement gamlay aur un mein lage taza phoolon ke poday wholesale aur retail rates par tayar karte hain. Hamara maqsad behtareen quality, khubsurat design aur fresh greenery seedha aap ke ghar aur garden tak pahunchana hai.</p>
+                <a href="tel:03014637127" class="btn btn-green"><i class="fa fa-phone"></i> Call: 0301-4637127</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Locations -->
+    <section id="contact">
+        <div class="section-header">
+            <h3>Rabta Karein & Nursery Visit Karein</h3>
+            <p>Orders, wholesale rates aur directions ke liye neechay diye gaye links use karein</p>
+        </div>
+
+        <div class="contact-grid">
+            <!-- Yawer Mushtaq -->
+            <div class="contact-card">
+                <i class="fa-solid fa-user-tie big-icon"></i>
+                <h4>Yawer Mushtaq</h4>
+                <p>Pots & Nursery Orders</p>
+                <a href="https://wa.me/923014637127" class="contact-link cl-wa" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i> 0301-4637127
+                </a>
+                <a href="tel:03166792527" class="contact-link cl-call">
+                    <i class="fa fa-phone"></i> 0316-6792527
+                </a>
+            </div>
+
+            <!-- Wajid Mehmood -->
+            <div class="contact-card">
+                <i class="fa-solid fa-user-tie big-icon"></i>
+                <h4>Wajid Mehmood</h4>
+                <p>Contact & Wholesale Inquiry</p>
+                <a href="https://wa.me/923034275234" class="contact-link cl-wa" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i> +92 303 4275234
+                </a>
+                <a href="tel:+923034275234" class="contact-link cl-call">
+                    <i class="fa fa-phone"></i> Call Now
+                </a>
+            </div>
+
+            <!-- Facebook & Maps -->
+            <div class="contact-card">
+                <i class="fa-solid fa-map-location-dot big-icon"></i>
+                <h4>Facebook & Locations</h4>
+                <p>Page follow karein ya Google Maps par rasta dekhein</p>
+                <a href="https://www.facebook.com/profile.php?id=61550009192025" class="contact-link cl-fb" target="_blank">
+                    <i class="fa-brands fa-facebook"></i> Facebook Page
+                </a>
+                <a href="https://maps.app.goo.gl/xgpAGTCU832HKeqs8" class="contact-link cl-map" target="_blank">
+                    <i class="fa-solid fa-location-dot"></i> Location 1 (Maps)
+                </a>
+                <a href="https://maps.app.goo.gl/qCYNPtA51VH3LWfH6" class="contact-link cl-map" target="_blank">
+                    <i class="fa-solid fa-location-dot"></i> Location 2 (Maps)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Mashallah Gamla Point. Handcrafted Cement Pots & Fresh Nursery Greenery.</p>
+    </footer>
+
+    <script>
+        function filterItems(category, btn) {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            document.querySelectorAll('#productGrid .card').forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
