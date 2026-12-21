@@ -3,29 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Mashallah Gamla Point - Cement Pots & Lush Greenery</title>
+
     <!-- SEO Meta Tags -->
     <meta name="description" content="Mashallah Gamla Point offers handcrafted cement pots (gamlay), decorative hexagonal planters, round tubs, and fresh flowering bougainvillea plants. Wholesale and retail available. Contact Yawer Mushtaq (0301-4637127) or Wajid Mehmood (+92 303 4275234).">
     <meta name="keywords" content="Mashallah Gamla Point, cement pots Pakistan, cement gamlay, nursery plants, flowering plants, bougainvillea pots, Pattoki nursery, wholesale cement pots">
     <meta name="author" content="Mashallah Gamla Point">
     <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://asadgq852-star.github.io/mashallah-gamla-point/">
 
     <!-- WhatsApp / Facebook Share Preview (Open Graph) -->
     <meta property="og:title" content="Mashallah Gamla Point - Handcrafted Cement Pots & Nursery Plants">
     <meta property="og:description" content="Mazboot cement gamlay aur fresh flowering plants seedha nursery se. Wholesale & retail orders ke liye rabta karein.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://USERNAME.github.io/mashallah-gamla-point/">
-    <meta property="og:image" content="https://USERNAME.github.io/mashallah-gamla-point/7.jpg">
+    <meta property="og:url" content="https://asadgq852-star.github.io/mashallah-gamla-point/">
+    <meta property="og:image" content="https://asadgq852-star.github.io/mashallah-gamla-point/7.jpg">
 
-    <!-- Local Business Schema (Google ko business details batane ke liye) -->
+    <!-- Local Business Schema -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
       "name": "Mashallah Gamla Point",
       "description": "Handcrafted cement pots (gamlay) and flowering nursery plants for wholesale and retail.",
-      "url": "https://USERNAME.github.io/mashallah-gamla-point/",
-      "image": "https://USERNAME.github.io/mashallah-gamla-point/7.jpg",
+      "url": "https://asadgq852-star.github.io/mashallah-gamla-point/",
+      "image": "https://asadgq852-star.github.io/mashallah-gamla-point/7.jpg",
       "telephone": "+92-301-4637127",
       "sameAs": [
         "https://www.facebook.com/profile.php?id=61550009192025",
@@ -34,7 +37,8 @@
       ]
     }
     </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -169,17 +173,17 @@
             transform: translateY(-1px);
         }
 
-        /* Hero Section - Pots & Greenery Focus */
+        /* Hero Section */
         .hero {
             position: relative;
-            min-height: 540px;
+            min-height: 520px;
             display: flex;
             align-items: center;
             justify-content: center;
             text-align: center;
             color: #fff;
             padding: 60px 5%;
-            background: linear-gradient(rgba(14, 52, 22, 0.62), rgba(14, 52, 22, 0.72)),
+            background: linear-gradient(rgba(14, 52, 22, 0.64), rgba(14, 52, 22, 0.74)),
                         url('7.jpg') center/cover no-repeat,
                         linear-gradient(135deg, #1b5e20, #388e3c);
         }
@@ -190,13 +194,12 @@
 
         .hero-badge {
             display: inline-block;
-            background: rgba(76, 175, 80, 0.25);
+            background: rgba(76, 175, 80, 0.26);
             border: 1px solid rgba(255,255,255,0.4);
             padding: 6px 16px;
             border-radius: 20px;
             font-size: 0.85rem;
             margin-bottom: 16px;
-            letter-spacing: 0.5px;
         }
 
         .hero h2 {
@@ -208,7 +211,7 @@
         }
 
         .hero p {
-            font-size: 1.12rem;
+            font-size: 1.1rem;
             margin-bottom: 28px;
             color: #eaf7ec;
         }
@@ -255,6 +258,48 @@
             color: var(--forest);
         }
 
+        /* Trust Strip */
+        .trust-strip {
+            max-width: 1220px;
+            margin: -34px auto 0;
+            padding: 0 5%;
+            position: relative;
+            z-index: 2;
+        }
+
+        .trust-grid {
+            background: #fff;
+            border-radius: 16px;
+            padding: 20px 24px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            box-shadow: 0 10px 24px rgba(20, 69, 31, 0.1);
+            border: 1px solid #d9e8dc;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .trust-item i {
+            font-size: 1.5rem;
+            color: var(--leaf);
+        }
+
+        .trust-item strong {
+            display: block;
+            color: var(--forest);
+            font-size: 0.96rem;
+        }
+
+        .trust-item span {
+            color: var(--text-muted);
+            font-size: 0.84rem;
+        }
+
         /* Section Common */
         section {
             max-width: 1320px;
@@ -264,7 +309,7 @@
 
         .section-header {
             text-align: center;
-            margin-bottom: 35px;
+            margin-bottom: 30px;
         }
 
         .section-header h3 {
@@ -279,17 +324,24 @@
             margin-top: 6px;
         }
 
-        /* Filter Tabs */
-        .filter-tabs {
+        /* Filter & Search Controls */
+        .controls-bar {
             display: flex;
             justify-content: center;
+            align-items: center;
             gap: 12px;
             flex-wrap: wrap;
             margin-bottom: 32px;
         }
 
+        .filter-tabs {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
         .tab-btn {
-            padding: 10px 22px;
+            padding: 10px 20px;
             border-radius: 25px;
             border: 2px solid var(--leaf);
             background: transparent;
@@ -303,6 +355,21 @@
         .tab-btn:hover {
             background: var(--leaf);
             color: #fff;
+        }
+
+        .search-box {
+            padding: 10px 16px;
+            border-radius: 25px;
+            border: 1.5px solid #c3d9c7;
+            background: #fff;
+            min-width: 240px;
+            font-size: 0.92rem;
+            color: var(--text-dark);
+            outline: none;
+        }
+
+        .search-box:focus {
+            border-color: var(--leaf);
         }
 
         /* Product Grid */
@@ -329,7 +396,7 @@
         }
 
         .card-img-wrap {
-            height: 270px;
+            height: 265px;
             background: #dfeade;
             overflow: hidden;
             position: relative;
@@ -350,7 +417,7 @@
             position: absolute;
             top: 12px;
             left: 12px;
-            background: rgba(20, 69, 31, 0.85);
+            background: rgba(20, 69, 31, 0.88);
             color: #fff;
             font-size: 0.75rem;
             padding: 4px 12px;
@@ -367,8 +434,15 @@
 
         .card-body h4 {
             color: var(--forest);
-            font-size: 1.18rem;
+            font-size: 1.16rem;
             margin-bottom: 6px;
+        }
+
+        .card-meta {
+            font-size: 0.8rem;
+            color: var(--leaf);
+            font-weight: 600;
+            margin-bottom: 8px;
         }
 
         .card-body p {
@@ -490,7 +564,7 @@
             margin-bottom: 16px;
         }
 
-        .contact-link {
+        .contact-link, .copy-btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -503,32 +577,57 @@
             font-size: 0.92rem;
             margin-top: 8px;
             transition: 0.2s;
+            border: none;
+            cursor: pointer;
         }
 
-        .cl-wa {
-            background: var(--whatsapp);
-            color: #fff;
-        }
+        .cl-wa { background: var(--whatsapp); color: #fff; }
+        .cl-call { background: rgba(255,255,255,0.14); color: #fff; border: 1px solid rgba(255,255,255,0.25); }
+        .cl-fb { background: var(--facebook); color: #fff; }
+        .cl-map { background: #f59e0b; color: #111; }
+        .copy-btn { background: #e8f5e9; color: var(--forest); }
 
-        .cl-call {
-            background: rgba(255,255,255,0.14);
-            color: #fff;
-            border: 1px solid rgba(255,255,255,0.25);
-        }
-
-        .cl-fb {
-            background: var(--facebook);
-            color: #fff;
-        }
-
-        .cl-map {
-            background: #f59e0b;
-            color: #111;
-        }
-
-        .contact-link:hover {
-            opacity: 0.92;
+        .contact-link:hover, .copy-btn:hover {
+            opacity: 0.94;
             transform: translateY(-2px);
+        }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            background-color: #25D366;
+            color: #ffffff;
+            border-radius: 50px;
+            padding: 12px 18px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            font-family: 'Poppins', Arial, sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+            z-index: 9999;
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #1ebe5d;
+            transform: scale(1.06);
+        }
+
+        @media (max-width: 600px) {
+            .whatsapp-float {
+                padding: 14px;
+                border-radius: 50%;
+                bottom: 18px;
+                right: 18px;
+            }
+            .wa-text {
+                display: none;
+            }
         }
 
         footer {
@@ -546,57 +645,10 @@
             nav ul { justify-content: center; gap: 14px; }
             .hero h2 { font-size: 2.1rem; }
             .owner-box { padding: 24px; }
+            .trust-strip { margin-top: 18px; }
         }
     </style>
 </head>
-    <!-- Floating WhatsApp Button -->
-<a href="https://wa.me/923014637127?text=Assalam-o-Alaikum!%20Mujhe%20Mashallah%20Gamla%20Point%20ke%20cement%20pots%20ya%20plants%20ke%20baray%20mein%20janna%20hai."
-   class="whatsapp-float"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="WhatsApp par rabta karein">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="28" height="28" fill="white">
-        <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
-    </svg>
-    <span class="wa-text">WhatsApp</span>
-</a>
-
-<style>
-.whatsapp-float {
-    position: fixed;
-    bottom: 22px;
-    right: 22px;
-    background-color: #25D366;
-    color: #ffffff;
-    border-radius: 50px;
-    padding: 12px 18px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    text-decoration: none;
-    font-family: Arial, sans-serif;
-    font-weight: bold;
-    font-size: 15px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
-    z-index: 9999;
-    transition: transform 0.2s ease, background-color 0.2s ease;
-}
-.whatsapp-float:hover {
-    background-color: #1ebe5d;
-    transform: scale(1.06);
-}
-@media (max-width: 600px) {
-    .whatsapp-float {
-        padding: 13px;
-        border-radius: 50%;
-        bottom: 18px;
-        right: 18px;
-    }
-    .wa-text {
-        display: none;
-    }
-}
-</style>
 <body>
 
     <!-- Top Bar -->
@@ -624,7 +676,7 @@
                     <li><a href="#owner">Owner</a></li>
                     <li><a href="#contact">Contact & Locations</a></li>
                     <li>
-                        <a href="https://wa.me/923014637127" class="nav-wa-btn" target="_blank">
+                        <a href="https://wa.me/923014637127" class="nav-wa-btn" target="_blank" rel="noopener noreferrer">
                             <i class="fa-brands fa-whatsapp"></i> Order Now
                         </a>
                     </li>
@@ -641,10 +693,39 @@
             <p>Apne ghar, lawn aur garden ke liye handcrafted cement gamlay aur un mein lage khoobsurat flowering poday — seedha Mashallah Gamla Point se.</p>
             <div class="hero-btns">
                 <a href="#collection" class="btn btn-green"><i class="fa-solid fa-leaf"></i> Dekhein Pots & Plants</a>
-                <a href="https://wa.me/923014637127" class="btn btn-outline" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp Order</a>
+                <a href="https://wa.me/923014637127" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp Order
+                </a>
             </div>
         </div>
     </section>
+
+    <!-- Trust Strip -->
+    <div class="trust-strip">
+        <div class="trust-grid">
+            <div class="trust-item">
+                <i class="fa-solid fa-hammer"></i>
+                <div>
+                    <strong>Handcrafted Cement</strong>
+                    <span>Mazboot finishing & weather-ready</span>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="fa-solid fa-tags"></i>
+                <div>
+                    <strong>Direct Nursery Rates</strong>
+                    <span>Wholesale & retail dono available</span>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <strong>2 Nursery Locations</strong>
+                    <span>Google Maps & WhatsApp booking</span>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- Pots & Greenery Collection -->
     <section id="collection">
@@ -653,23 +734,26 @@
             <p>Mazboot design ke gamlay aur taza phoolon wale poday</p>
         </div>
 
-        <div class="filter-tabs">
-            <button class="tab-btn active" onclick="filterItems('all', this)">All Products</button>
-            <button class="tab-btn" onclick="filterItems('pots', this)">Cement Pots</button>
-            <button class="tab-btn" onclick="filterItems('plants', this)">Flowering Plants</button>
+        <div class="controls-bar">
+            <div class="filter-tabs">
+                <button type="button" class="tab-btn active" data-filter="all">All (7)</button>
+                <button type="button" class="tab-btn" data-filter="pots">Cement Pots (4)</button>
+                <button type="button" class="tab-btn" data-filter="plants">Flowering Plants (3)</button>
+            </div>
+            <input type="search" id="searchInput" class="search-box" placeholder="Search pot ya plant..." autocomplete="off">
         </div>
 
         <div class="grid" id="productGrid">
-            <!-- Cement Pots -->
             <div class="card" data-category="pots">
                 <div class="card-img-wrap">
                     <span class="badge-cat">Cement Pot</span>
-                    <img src="yawer gamla1.webp" alt="Hexagonal Cement Pots" onerror="this.src='https://placehold.co/600x400/d9e8dc/14451f?text=Hexagonal+Cement+Pots'">
+                    <img src="yawer gamla1.webp" alt="Hexagonal Cement Pots" loading="lazy" data-fallback-hide>
                 </div>
                 <div class="card-body">
                     <h4>Hexagonal Decorative Pots</h4>
+                    <div class="card-meta">Lawn & Gate • Wholesale / Retail</div>
                     <p>Floral embossing aur mazboot finishing wale hexagonal cement gamlay — lawn aur gate ke liye best.</p>
-                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Hexagonal%20Cement%20Pots%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Hexagonal%20Cement%20Pots%20ke%20baray%20mein%20janna%20hai." target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
                     </a>
                 </div>
@@ -678,12 +762,13 @@
             <div class="card" data-category="pots">
                 <div class="card-img-wrap">
                     <span class="badge-cat">Cement Pot</span>
-                    <img src="4.webp" alt="Round Cement Tubs" onerror="this.src='https://placehold.co/600x400/d9e8dc/14451f?text=Round+Cement+Tubs'">
+                    <img src="4.webp" alt="Round Cement Tubs" loading="lazy" data-fallback-hide>
                 </div>
                 <div class="card-body">
                     <h4>Round Cement Tubs & Planters</h4>
+                    <div class="card-meta">Large & Medium • Trees & Shrubs</div>
                     <p>Bade aur darmiyane size ke gol cement pots, jo darakht aur flowering plants ke liye ideal hain.</p>
-                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Round%20Cement%20Tubs%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Round%20Cement%20Tubs%20ke%20baray%20mein%20janna%20hai." target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
                     </a>
                 </div>
@@ -692,12 +777,13 @@
             <div class="card" data-category="pots">
                 <div class="card-img-wrap">
                     <span class="badge-cat">Cement Pot</span>
-                    <img src="3.webp" alt="Rectangular Cement Trough" onerror="this.src='https://placehold.co/600x400/d9e8dc/14451f?text=Rectangular+Cement+Pots'">
+                    <img src="3.webp" alt="Rectangular Cement Trough" loading="lazy" data-fallback-hide>
                 </div>
                 <div class="card-body">
                     <h4>Rectangular Cement Troughs</h4>
+                    <div class="card-meta">Terrace & Wall • Climbers</div>
                     <p>Boundary walls, terrace aur belon (climbers) ke liye lambi shape ke mazboot cement planters.</p>
-                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Rectangular%20Cement%20Troughs%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Rectangular%20Cement%20Troughs%20ke%20baray%20mein%20janna%20hai." target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
                     </a>
                 </div>
@@ -706,27 +792,28 @@
             <div class="card" data-category="pots">
                 <div class="card-img-wrap">
                     <span class="badge-cat">Cement Pot</span>
-                    <img src="2.webp" alt="Oval Cement Planters" onerror="this.src='https://placehold.co/600x400/d9e8dc/14451f?text=Oval+Cement+Planters'">
+                    <img src="2.webp" alt="Oval Cement Planters" loading="lazy" data-fallback-hide>
                 </div>
                 <div class="card-body">
                     <h4>Oval & Dish Cement Planters</h4>
+                    <div class="card-meta">Patio & Garden • Multi-Plant</div>
                     <p>Wide-mouth oval gamlay, jo multi-plant arrangement aur miniature garden look ke liye khoobsurat lagte hain.</p>
-                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Oval%20Cement%20Planters%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Oval%20Cement%20Planters%20ke%20baray%20mein%20janna%20hai." target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
                     </a>
                 </div>
             </div>
 
-            <!-- Flowering Plants & Greenery -->
             <div class="card" data-category="plants">
                 <div class="card-img-wrap">
                     <span class="badge-cat">Greenery</span>
-                    <img src="7.jpg" alt="Bougainvillea Topiary Tree" onerror="this.src='https://placehold.co/600x400/cde6d2/14451f?text=Bougainvillea+Topiary'">
+                    <img src="7.jpg" alt="Bougainvillea Topiary Tree" loading="lazy" data-fallback-hide>
                 </div>
                 <div class="card-body">
                     <h4>Bougainvillea Topiary in Pot</h4>
+                    <div class="card-meta">Sun-Loving • Ready in Pot</div>
                     <p>Lal aur orange phoolon se bhare umbrella-shaped bougainvillea poday, hamare apne cement gamle mein ready.</p>
-                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Bougainvillea%20Topiary%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Bougainvillea%20Topiary%20ke%20baray%20mein%20janna%20hai." target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
                     </a>
                 </div>
@@ -735,12 +822,13 @@
             <div class="card" data-category="plants">
                 <div class="card-img-wrap">
                     <span class="badge-cat">Greenery</span>
-                    <img src="6.jpg" alt="Colorful Bougainvillea Collection" onerror="this.src='https://placehold.co/600x400/cde6d2/14451f?text=Colorful+Bougainvillea'">
+                    <img src="6.jpg" alt="Colorful Bougainvillea Collection" loading="lazy" data-fallback-hide>
                 </div>
                 <div class="card-body">
                     <h4>Tall Multi-Color Bougainvillea</h4>
+                    <div class="card-meta">Outdoor • Vibrant Blooms</div>
                     <p>Oonchay aur bharpoor phoolon wale colorful plants jo aapke garden ko fresh aur vibrant look dete hain.</p>
-                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Tall%20Bougainvillea%20Pots%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Tall%20Bougainvillea%20Pots%20ke%20baray%20mein%20janna%20hai." target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
                     </a>
                 </div>
@@ -749,12 +837,13 @@
             <div class="card" data-category="plants">
                 <div class="card-img-wrap">
                     <span class="badge-cat">Greenery</span>
-                    <img src="5.jpg" alt="Bonsai Style Bougainvillea" onerror="this.src='https://placehold.co/600x400/cde6d2/14451f?text=Bonsai+Bougainvillea'">
+                    <img src="5.jpg" alt="Bonsai Style Bougainvillea" loading="lazy" data-fallback-hide>
                 </div>
                 <div class="card-body">
                     <h4>Bonsai-Style Flowering Display</h4>
+                    <div class="card-meta">Entrance Focal • Limited Stock</div>
                     <p>Khaas shaped stems aur mix red/orange flowers — entrance aur patio ke liye shandar centerpiece.</p>
-                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Bonsai%20Bougainvillea%20ke%20baray%20mein%20janna%20hai." target="_blank">
+                    <a class="card-order" href="https://wa.me/923014637127?text=Assalam%20o%20Alaikum,%20mujhe%20Bonsai%20Bougainvillea%20ke%20baray%20mein%20janna%20hai." target="_blank" rel="noopener noreferrer">
                         <i class="fa-brands fa-whatsapp"></i> Order on WhatsApp
                     </a>
                 </div>
@@ -766,7 +855,7 @@
     <section id="owner">
         <div class="owner-box">
             <div class="owner-photo">
-                <img src="yswer.jpg" alt="Yawer Mushtaq - Mashallah Gamla Point" onerror="this.src='https://placehold.co/400x450/d9e8dc/14451f?text=Yawer+Mushtaq'">
+                <img src="yswer.jpg" alt="Yawer Mushtaq - Mashallah Gamla Point" loading="lazy" data-fallback-hide>
             </div>
             <div class="owner-info">
                 <span class="owner-tag">Owner & Nursery Head</span>
@@ -785,44 +874,47 @@
         </div>
 
         <div class="contact-grid">
-            <!-- Yawer Mushtaq -->
             <div class="contact-card">
                 <i class="fa-solid fa-user-tie big-icon"></i>
                 <h4>Yawer Mushtaq</h4>
                 <p>Pots & Nursery Orders</p>
-                <a href="https://wa.me/923014637127" class="contact-link cl-wa" target="_blank">
+                <a href="https://wa.me/923014637127" class="contact-link cl-wa" target="_blank" rel="noopener noreferrer">
                     <i class="fa-brands fa-whatsapp"></i> 0301-4637127
                 </a>
                 <a href="tel:03166792527" class="contact-link cl-call">
                     <i class="fa fa-phone"></i> 0316-6792527
                 </a>
+                <button type="button" class="copy-btn" data-copy="0301-4637127">
+                    <i class="fa-regular fa-copy"></i> Copy 0301 Number
+                </button>
             </div>
 
-            <!-- Wajid Mehmood -->
             <div class="contact-card">
                 <i class="fa-solid fa-user-tie big-icon"></i>
                 <h4>Wajid Mehmood</h4>
                 <p>Contact & Wholesale Inquiry</p>
-                <a href="https://wa.me/923034275234" class="contact-link cl-wa" target="_blank">
+                <a href="https://wa.me/923034275234" class="contact-link cl-wa" target="_blank" rel="noopener noreferrer">
                     <i class="fa-brands fa-whatsapp"></i> +92 303 4275234
                 </a>
                 <a href="tel:+923034275234" class="contact-link cl-call">
                     <i class="fa fa-phone"></i> Call Now
                 </a>
+                <button type="button" class="copy-btn" data-copy="+92 303 4275234">
+                    <i class="fa-regular fa-copy"></i> Copy Number
+                </button>
             </div>
 
-            <!-- Facebook & Maps -->
             <div class="contact-card">
                 <i class="fa-solid fa-map-location-dot big-icon"></i>
                 <h4>Facebook & Locations</h4>
                 <p>Page follow karein ya Google Maps par rasta dekhein</p>
-                <a href="https://www.facebook.com/profile.php?id=61550009192025" class="contact-link cl-fb" target="_blank">
+                <a href="https://www.facebook.com/profile.php?id=61550009192025" class="contact-link cl-fb" target="_blank" rel="noopener noreferrer">
                     <i class="fa-brands fa-facebook"></i> Facebook Page
                 </a>
-                <a href="https://maps.app.goo.gl/xgpAGTCU832HKeqs8" class="contact-link cl-map" target="_blank">
+                <a href="https://maps.app.goo.gl/xgpAGTCU832HKeqs8" class="contact-link cl-map" target="_blank" rel="noopener noreferrer">
                     <i class="fa-solid fa-location-dot"></i> Location 1 (Maps)
                 </a>
-                <a href="https://maps.app.goo.gl/qCYNPtA51VH3LWfH6" class="contact-link cl-map" target="_blank">
+                <a href="https://maps.app.goo.gl/qCYNPtA51VH3LWfH6" class="contact-link cl-map" target="_blank" rel="noopener noreferrer">
                     <i class="fa-solid fa-location-dot"></i> Location 2 (Maps)
                 </a>
             </div>
@@ -833,19 +925,89 @@
         <p>© 2026 Mashallah Gamla Point. Handcrafted Cement Pots & Fresh Nursery Greenery.</p>
     </footer>
 
-    <script>
-        function filterItems(category, btn) {
-            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923014637127?text=Assalam-o-Alaikum!%20Mujhe%20Mashallah%20Gamla%20Point%20ke%20cement%20pots%20ya%20plants%20ke%20baray%20mein%20janna%20hai."
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="WhatsApp par rabta karein">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="28" height="28" fill="white">
+            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+        </svg>
+        <span class="wa-text">WhatsApp</span>
+    </a>
 
-            document.querySelectorAll('#productGrid .card').forEach(card => {
-                if (category === 'all' || card.dataset.category === category) {
-                    card.style.display = 'flex';
-                } else {
-                    card.style.display = 'none';
-                }
+    <script>
+        (function () {
+            let currentCategory = 'all';
+            const searchInput = document.getElementById('searchInput');
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            const cards = document.querySelectorAll('#productGrid .card');
+
+            function applyFilters() {
+                const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+                cards.forEach(card => {
+                    const matchesCat = currentCategory === 'all' || card.dataset.category === currentCategory;
+                    const matchesText = !query || card.textContent.toLowerCase().includes(query);
+                    card.style.display = (matchesCat && matchesText) ? 'flex' : 'none';
+                });
+            }
+
+            tabButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    currentCategory = btn.dataset.filter || 'all';
+                    tabButtons.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    applyFilters();
+                });
             });
-        }
+
+            if (searchInput) {
+                searchInput.addEventListener('input', applyFilters);
+            }
+
+            document.querySelectorAll('img[data-fallback-hide]').forEach(img => {
+                img.addEventListener('error', () => {
+                    img.style.display = 'none';
+                });
+            });
+
+            function fallbackCopy(text) {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.setAttribute('readonly', '');
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                let ok = false;
+                try { ok = document.execCommand('copy'); } catch (_) { ok = false; }
+                document.body.removeChild(ta);
+                return ok;
+            }
+
+            document.querySelectorAll('.copy-btn').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const text = btn.dataset.copy || '';
+                    let copied = false;
+                    if (navigator.clipboard && window.isSecureContext) {
+                        try {
+                            await navigator.clipboard.writeText(text);
+                            copied = true;
+                        } catch (_) {
+                            copied = fallbackCopy(text);
+                        }
+                    } else {
+                        copied = fallbackCopy(text);
+                    }
+                    const oldHtml = btn.innerHTML;
+                    btn.innerHTML = copied
+                        ? '<i class="fa-solid fa-check"></i> Copied!'
+                        : '<i class="fa-solid fa-circle-exclamation"></i> Copy manually';
+                    setTimeout(() => { btn.innerHTML = oldHtml; }, 1600);
+                });
+            });
+        })();
     </script>
 </body>
 </html>
