@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://USERNAME.github.io/mashallah-gamla-point/sitemap.xml
+Sitemap: https://asadgq852-star.github.io/mashallah-gamla-point/sitemap.xml
